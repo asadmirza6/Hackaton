@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="140" viewBox="0 0 240 140">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="140" rx="20" fill="#0f172a"/>
+  <circle cx="120" cy="70" r="40" fill="url(#glow)">
+    <animate attributeName="r" from="35" to="45" dur="1s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.8;1;0.8" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="none" stroke="#fef3c7" stroke-width="4" stroke-linecap="round">
+    <path d="M90 30 Q120 10 150 30" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M90 110 Q120 130 150 110" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="120" y="90" font-family="Segoe UI" font-size="14" text-anchor="middle" fill="#e0f2fe">
+    Physical AI
+  </text>
+</svg>

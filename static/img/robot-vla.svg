@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="140" viewBox="0 0 240 140">
+  <rect width="240" height="140" rx="20" fill="#0f172a"/>
+  <circle cx="120" cy="70" r="40" fill="#f472b6" opacity="0.5">
+    <animate attributeName="r" values="35;40;35" dur="1.3s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M60 40 L180 40 L180 100 L60 100 Z" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="100" cy="70" r="10" fill="#fef3c7">
+    <animate attributeName="cx" values="100;140;100" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="120" y="125" text-anchor="middle" fill="#cbd5f5" font-size="14" font-family="Segoe UI">
+    VLA Loop
+  </text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="140" viewBox="0 0 240 140">
+  <rect width="240" height="140" rx="20" fill="#0f172a"/>
+  <rect x="40" y="40" width="60" height="60" rx="8" fill="#38bdf8" opacity="0.6">
+    <animate attributeName="x" values="40;60;40" dur="1.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="140" y="40" width="60" height="60" rx="8" fill="#a855f7" opacity="0.6">
+    <animate attributeName="x" values="140;120;140" dur="1.8s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M100 70 Q120 50 140 70" stroke="#fef3c7" stroke-width="4" fill="none" stroke-linecap="round">
+    <animate attributeName="stroke-dasharray" values="20 10;10 20" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <text x="120" y="120" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI" font-size="14">
+    Digital Twin Sync
+  </text>
+</svg>
